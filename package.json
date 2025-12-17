@@ -1,0 +1,21 @@
+{
+  "name": "promo-platform-ui",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:admin": "cd apps/admin && npm run dev",
+    "dev:mobile": "cd apps/mobile && npm run start",
+    "build:shared": "cd packages/shared-types && npm run build"
+  },
+  "overrides": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native-renderer": "19.1.0",
+    "@types/react": "~19.1.10",
+    "@types/react-dom": "~19.1.10"
+  }
+}
